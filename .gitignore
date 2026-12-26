@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.tsbuildinfo
+*.nocturne.json
+*_audio/
+target-wsl/
